@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATOMIKA | Nomor Atom & Nomor Massa</title>
+<style>
+:root{--bg:#07111f;--panel:#101f34;--panel2:#142943;--cyan:#45e2f5;--blue:#568cff;--purple:#a78bfa;--text:#eaf4ff;--muted:#a8bad0;--line:#29415e;--green:#56e3a0;--red:#ff7d91}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#172c50 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.65 Segoe UI,Arial,sans-serif}
+header{padding:38px 6%;background:linear-gradient(120deg,#102b4cdd,#171d43dd);border-bottom:1px solid var(--line)}
+.kicker{color:var(--cyan);letter-spacing:3px;font-size:12px;font-weight:800}.hero{max-width:1100px;margin:auto}h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:12px 0}h1 span{color:var(--cyan)}.hero p{max-width:760px;color:var(--muted)}
+main{max-width:1100px;margin:28px auto;padding:0 18px;display:grid;grid-template-columns:230px 1fr;gap:22px}
+nav,.card{background:linear-gradient(145deg,#11243a,#0d1b2d);border:1px solid var(--line);border-radius:18px}
+nav{padding:18px;height:max-content;position:sticky;top:16px}nav b{display:block;color:var(--cyan);margin:0 0 10px}nav a{display:block;text-decoration:none;color:var(--muted);padding:8px 10px;border-radius:9px;font-size:14px}nav a:hover{background:#1b3655;color:white}
+.content{min-width:0}.card{padding:24px;margin-bottom:18px}.tag{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1.5px}h2{margin:5px 0 14px;font-size:25px}h3{margin:12px 0 5px;color:#d9eaff}.muted{color:var(--muted)}.formula{background:#081625;border:1px solid #315273;border-radius:14px;padding:18px;text-align:center;font-size:24px;font-weight:800;color:var(--cyan);margin:14px 0}.formula small{display:block;font-size:13px;font-weight:400;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mini{background:#0a1929;border:1px solid var(--line);border-radius:13px;padding:15px}.mini strong{color:var(--cyan)}.example{border-left:3px solid var(--purple);padding:10px 15px;background:#101d31;border-radius:0 10px 10px 0;margin:12px 0}
+label{display:block;color:var(--muted);font-size:13px;margin:12px 0 5px}input,select{width:100%;padding:11px;border-radius:10px;border:1px solid #36516f;background:#081625;color:white;font:inherit}button{border:0;border-radius:10px;padding:11px 16px;background:linear-gradient(90deg,#267fd4,#5369e8);color:white;font-weight:700;cursor:pointer;margin-top:12px}button:hover{filter:brightness(1.15)}.result{margin-top:15px;padding:16px;background:#081625;border:1px solid #315273;border-radius:13px;min-height:75px}.result strong{color:var(--green)}.atomnote{font-size:24px;font-weight:800;color:var(--cyan);letter-spacing:2px}
+.question{padding:15px 0;border-bottom:1px solid var(--line)}.question:last-child{border:0}.question p{font-weight:650;margin:0 0 8px}.question label{display:flex;gap:8px;align-items:center;color:var(--text);margin:6px 0}.question input{width:auto}
+#score{font-weight:800;color:var(--cyan);margin-top:12px}
+footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
+@media(max-width:760px){main{grid-template-columns:1fr}nav{position:static;display:flex;flex-wrap:wrap;gap:4px}nav b{width:100%}.grid{grid-template-columns:1fr}.card{padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="hero"><div class="kicker">ATOMIKA • KIMIA SMA KELAS X • MODUL 03</div><h1>Nomor Atom <span>&</span><br>Nomor Massa</h1><p>Pelajari cara membaca notasi atom dan menentukan jumlah proton, neutron, serta elektron. Gunakan kalkulator interaktif untuk menguji pemahamanmu.</p></div></header>
+<main>
+<nav><b>NAVIGASI MODUL</b><a href="#tujuan">Tujuan belajar</a><a href="#konsep">Konsep dasar</a><a href="#notasi">Notasi atom</a><a href="#contoh">Contoh soal</a><a href="#lab">Kalkulator atom</a><a href="#kuis">Kuis evaluasi</a></nav>
+<div class="content">
+<section class="card" id="tujuan"><div class="tag">01 • TARGET BELAJAR</div><h2>Apa yang akan kamu kuasai?</h2><div class="grid"><div class="mini">🔹 Menjelaskan pengertian <strong>nomor atom (Z)</strong>.</div><div class="mini">🔹 Menjelaskan pengertian <strong>nomor massa (A)</strong>.</div><div class="mini">🔹 Menentukan jumlah proton, neutron, dan elektron.</div><div class="mini">🔹 Membaca notasi atom dan ion sederhana.</div></div></section>
+<section class="card" id="konsep"><div class="tag">02 • KONSEP DASAR</div><h2>Kenali Z dan A</h2>
+<div class="grid"><div class="mini"><h3>Nomor atom (Z)</h3><p>Nomor atom menunjukkan jumlah <strong>proton</strong> di dalam inti atom. Setiap unsur memiliki nomor atom yang khas.</p><div class="formula">Z = p<small>p = jumlah proton</small></div></div>
+<div class="mini"><h3>Nomor massa (A)</h3><p>Nomor massa merupakan jumlah proton dan neutron di dalam inti atom.</p><div class="formula">A = p + n<small>n = jumlah neutron</small></div></div></div>
+<h3>Hubungan jumlah partikel</h3><ul><li><b>Proton:</b> p = Z</li><li><b>Neutron:</b> n = A − Z</li><li><b>Elektron atom netral:</b> e = Z</li><li><b>Ion positif:</b> elektron berkurang sesuai besar muatan positif.</li><li><b>Ion negatif:</b> elektron bertambah sesuai besar muatan negatif.</li></ul>
+<div class="formula">n = A − Z <small>Ingat: nomor massa tidak sama dengan massa atom relatif pada tabel periodik.</small></div></section>
+<section class="card" id="notasi"><div class="tag">03 • MEMBACA SIMBOL</div><h2>Notasi atom</h2><p>Notasi atom ditulis dengan nomor massa di kiri atas lambang unsur dan nomor atom di kiri bawah.</p><div class="formula"><span class="atomnote">²³₁₁Na</span><small>Natrium-23: A = 23 dan Z = 11</small></div><p>Artinya, atom natrium tersebut memiliki 11 proton, 12 neutron, dan jika netral memiliki 11 elektron.</p><div class="example"><b>Petunjuk cepat:</b> angka atas = A (proton + neutron); angka bawah = Z (proton). Muatan ion ditulis di kanan atas lambang unsur.</div></section>
+<section class="card" id="contoh"><div class="tag">04 • CONTOH TERBIMBING</div><h2>Perhatikan cara menghitung</h2>
+<div class="example"><b>Contoh 1 — Natrium-23 (²³₁₁Na), netral</b><br>p = 11; n = 23 − 11 = 12; e = 11.</div>
+<div class="example"><b>Contoh 2 — Karbon-12 (¹²₆C), netral</b><br>p = 6; n = 12 − 6 = 6; e = 6.</div>
+<div class="example"><b>Contoh 3 — Magnesium (²⁴₁₂Mg²⁺)</b><br>p = 12; n = 24 − 12 = 12; e = 12 − 2 = 10.</div>
+<div class="example"><b>Contoh 4 — Klorida (³⁵₁₇Cl⁻)</b><br>p = 17; n = 35 − 17 = 18; e = 17 + 1 = 18.</div></section>
+<section class="card" id="lab"><div class="tag">05 • LAB INTERAKTIF</div><h2>Kalkulator partikel atom</h2><p class="muted">Masukkan nomor atom, nomor massa, dan muatan. Kalkulator akan menentukan jumlah proton, neutron, dan elektron.</p>
+<div class="grid"><div><label for="z">Nomor atom (Z)</label><input id="z" type="number" min="1" max="118" value="11"></div><div><label for="a">Nomor massa (A)</label><input id="a" type="number" min="1" max="300" value="23"></div><div><label for="charge">Muatan partikel</label><select id="charge"><option value="0">Netral (0)</option><option value="1">+1</option><option value="2">+2</option><option value="3">+3</option><option value="-1">−1</option><option value="-2">−2</option><option value="-3">−3</option></select></div><div><label for="symbol">Lambang unsur (opsional)</label><input id="symbol" maxlength="3" value="Na" placeholder="Contoh: Na"></div></div>
+<button onclick="calculate()">Hitung partikel</button><button onclick="resetCalc()" style="background:#334b68">Kembalikan contoh</button><div class="result" id="result" aria-live="polite">Tekan tombol <b>Hitung partikel</b> untuk melihat hasil.</div></section>
+<section class="card" id="kuis"><div class="tag">06 • UJI PEMAHAMAN</div><h2>Kuis evaluasi</h2><p class="muted">Pilih satu jawaban pada setiap soal, lalu tekan Periksa Jawaban.</p>
+<form id="quiz">
+<div class="question"><p>1. Nomor atom menunjukkan jumlah ...</p><label><input type="radio" name="q1" value="a"> neutron</label><label><input type="radio" name="q1" value="b"> proton</label><label><input type="radio" name="q1" value="c"> proton dan neutron</label></div>
+<div class="question"><p>2. Atom netral memiliki nomor atom 8. Jumlah elektronnya adalah ...</p><label><input type="radio" name="q2" value="a"> 6</label><label><input type="radio" name="q2" value="b"> 8</label><label><input type="radio" name="q2" value="c"> 16</label></div>
+<div class="question"><p>3. Atom ²³₁₁Na memiliki jumlah neutron ...</p><label><input type="radio" name="q3" value="a"> 11</label><label><input type="radio" name="q3" value="b"> 23</label><label><input type="radio" name="q3" value="c"> 12</label></div>
+<div class="question"><p>4. Ion Mg²⁺ memiliki nomor atom 12. Jumlah elektronnya adalah ...</p><label><input type="radio" name="q4" value="a"> 10</label><label><input type="radio" name="q4" value="b"> 12</label><label><input type="radio" name="q4" value="c"> 14</label></div>
+<div class="question"><p>5. Jika A = 40 dan Z = 20, jumlah proton dan neutron berturut-turut adalah ...</p><label><input type="radio" name="q5" value="a"> 20 dan 20</label><label><input type="radio" name="q5" value="b"> 40 dan 20</label><label><input type="radio" name="q5" value="c"> 20 dan 40</label></div>
+<button type="button" onclick="checkQuiz()">Periksa Jawaban</button><button type="reset" style="background:#334b68" onclick="document.getElementById('score').textContent=''">Ulangi kuis</button></form><div id="score" aria-live="polite"></div></section>
+</div></main><footer>ATOMIKA • Media pembelajaran interaktif Struktur Atom • Modul 03</footer>
+<script>
+function calculate(){
+ const z=Number(document.getElementById('z').value),a=Number(document.getElementById('a').value),c=Number(document.getElementById('charge').value),s=document.getElementById('symbol').value.trim()||'X',out=document.getElementById('result');
+ if(!Number.isInteger(z)||!Number.isInteger(a)||z<1||z>118||a<z||a>300){out.innerHTML='<span style="color:var(--red)">Periksa input: Z harus 1–118 dan A harus bilangan bulat yang sama dengan atau lebih besar dari Z.</span>';return}
+ const p=z,n=a-z,e=z-c,sign=c>0?'+'+c:c<0?'−'+Math.abs(c):'';
+ out.innerHTML='<div class="atomnote">'+a+' '+s+'<sup>'+sign+'</sup><sub>'+z+'</sub></div><div class="grid"><div class="mini">Proton<br><strong>'+p+'</strong></div><div class="mini">Neutron<br><strong>'+n+'</strong></div><div class="mini">Elektron<br><strong>'+e+'</strong></div><div class="mini">Muatan<br><strong>'+(c===0?'Netral':sign)+'</strong></div></div><p><strong>Kesimpulan:</strong> partikel ini memiliki '+p+' proton, '+n+' neutron, dan '+e+' elektron.</p>';
+}
+function resetCalc(){document.getElementById('z').value=11;document.getElementById('a').value=23;document.getElementById('charge').value=0;document.getElementById('symbol').value='Na';calculate()}
+function checkQuiz(){const ans={q1:'b',q2:'b',q3:'c',q4:'a',q5:'a'};let score=0,done=0;for(const [q,a] of Object.entries(ans)){const pick=document.querySelector('input[name="'+q+'"]:checked');if(pick){done++;if(pick.value===a)score++}}const el=document.getElementById('score');if(done<5){el.textContent='Kamu baru menjawab '+done+' dari 5 soal. Lengkapi semua jawaban dahulu.';return}const msg=['Perlu belajar lagi. Baca kembali konsep Z dan A.','Terus berlatih! Periksa kembali contoh perhitungan.','Cukup baik! Sedikit lagi menuju penguasaan materi.','Bagus! Pemahamanmu sudah kuat.','Sangat baik! Kamu memahami konsep nomor atom dan nomor massa.','Sempurna! Semua jawaban benar.'];el.textContent='Skor: '+score+'/5 — '+(score*20)+'%. '+msg[score]}
+calculate();
+</script></body></html>
